@@ -37,5 +37,5 @@ jwt:
 
 # 文件上传配置
 file:
-  upload-path: D:/uploads12/
-#  upload-path: /data/uploads12/
+#  upload-path: D:/uploads12/
+  upload-path: /data/uploads12/
