@@ -7,8 +7,8 @@ spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://mysql:3306/db_pet_adoption?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
-    username: root
-    password: Gyy123456++
+    username: 你的mysql用户名
+    password: 你的mysql密码
   jackson:
     date-format: yyyy-MM-dd HH:mm:ss
     time-zone: GMT+8
@@ -37,5 +37,5 @@ jwt:
 
 # 文件上传配置
 file:
-#  upload-path: D:/uploads12/
-  upload-path: /data/uploads12/
+  upload-path: D:/uploads12/
+#  upload-path: /data/uploads12/
